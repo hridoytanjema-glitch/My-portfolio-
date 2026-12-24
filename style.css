@@ -1,0 +1,409 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+    color: #333;
+}
+
+header {
+    background: #087f5b;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    font-size: 35px;
+}
+
+nav {
+    background: #064e3b;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 12px;
+    font-weight: bold;
+}
+
+.welcome {
+    text-align: center;
+    padding: 35px 10px;
+}
+
+.welcome h2 {
+    color: #087f5b;
+    margin-bottom: 10px;
+}
+
+#products {
+    text-align: center;
+    padding: 20px;
+}
+
+#products h2 {
+    margin-bottom: 25px;
+    color: #087f5b;
+}
+
+.product-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.product {
+    background: white;
+    padding: 12px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px #ccc;
+}
+
+.product img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.product h3 {
+    margin:">
+   0;
+}
+
+.product p {
+    margin-bottom: 12px;
+}
+
+.product button {
+    background: #087f5b;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+}
+
+footer {
+    background: #064e3b;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 25px;
+}
+
+@media (max-width: 400px) {
+    .product-container {
+        grid-template-columns: 1fr;
+    }
+}
+#order {
+    background: white;
+    padding: 25px;
+    margin: 20px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+#order h2 {
+    color: #087f5b;
+    margin-bottom: 20px;
+}
+
+#order input {
+    display: block;
+    width: 100%;
+    padding: 13px;
+    margin: 12px 0;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    font-size: 16px;
+}
+
+#order button {
+    background: #087f5b;
+    color: white;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 7px;
+    font-size: 16px;
+}
+.whatsapp {
+    display: block;
+    background: #087f5b;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin: 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+button {
+    background-color: #ff6600;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #e65c00;
+}
+.search-box {
+    text-align: center;
+    margin: 20px;
+}
+
+.search-box input {
+    padding: 12px;
+    widthiv>
+ ;
+    border: 2px solid #008000;
+    border-radius: 8px;
+}
+
+.search-box button {
+    padding: 12px;
+    background: green;
+    color: white;
+    border: none;
+    border-radius: 8px;
+}
+body {
+    background-color: #f4fff4;
+    color: #222;
+}
+
+header {
+    background: linear-gradient(90deg, #008000, #00b36b);
+}
+
+.product {
+    transition: 0.3s;
+}
+
+.product:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px #999;
+}
+@media screen and (max-wi
+                   dth: 600px) {
+    .products {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .product img {
+        width: 100%;
+        height: 150px;
+        object-fit: cover;
+    }
+
+    .product {
+        padding: 8px;
+    }
+
+    button {
+        width: 100%;
+    }
+}
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #fff8fb;
+    color: #333;
+}
+
+header {
+    background: linear-gradient(135deg, #e91e63, #ff80ab);
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+nav {
+    background: #ffffff;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 2px 8px #ddd;
+}
+
+nav a {
+    color: #e91e63;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+}
+
+h2 {
+    color: #e91e63;
+    text-align: center;
+}
+
+.product-container {
+    display: grid;
+    grid-template-columns:
+    repeat(auto-fit, minmax(150px, 1fr));
+    gap: 18px;
+    padding: 15px;
+}
+
+.product-card {
+    background: white;
+    border-radius: 14px;
+    padding: 12px;
+    text-align: center;
+    box-shadow: 0 3px 12px #e8cbd6;
+}
+
+.product-card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+button {
+    background: #e91e63;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 25px;
+    cursor: pointer;
+}
+/* ShopBD Pink Theme */
+
+body {
+    background-color: #fff5f8;
+    color: #333;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background: linear-gradient(
+        135deg,
+        #ec407a,
+        #f8bbd0
+    );
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+nav {
+    background: white;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 3px 10px #f3c5d5;
+}
+
+nav a {
+    color: #d81b60;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 8px;
+}
+
+h2 {
+    color: #d81b60;
+    text-align: center;
+}
+
+button {
+    background: #e91e63;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+.product-card {
+    background: white;
+    border-radius: 15px;
+    padding: 12px;
+    box-shadow: 0 3px 12px #f2c6d5;
+    text-align: center;
+}
+/* Beautiful ShopBD Product Cards */
+
+.product-container {
+    display: grid;
+    grid-template-columns:
+    repeat(2, minmax(0, 1fr));
+    gap: 15px;
+    padding: 15px;
+}
+
+.product-card {
+    background: #ffffff;
+    border-radius: 16px;
+    overflow: hidden;
+    padding: 10px;
+    text-align: center;
+    box-shadow: 0 4px 12px #f3c5d5;
+    transition: 0.3s;
+}
+
+.product-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.product-card h3 {
+    color: #d81b60;
+    font-size: 16px;
+}
+
+.product-card p {
+    color: #444;
+    font-weight: bold;
+}
+
+.product-card button {
+    width: 100%;
+    margin-top: 7px;
+    padding: 10px 5px;
+    border-radius: 20px;
+    background: #e91e63;
+    color: white;
+    border: none;
+}
+/* ShopBD Product Buttons */
+
+.product-card button {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    border: none;
+    border-radius: 25px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.product-card .add-cart {
+    background: #f8bbd0;
+    color: #880e4f;
+.product-card .buy-now {
+    background: #e91e63;
+    color: white;
+}
+
+.product-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+    display: block;
+{

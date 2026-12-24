@@ -1,0 +1,430 @@
+}
+  <!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ShopBD - Online Fashion Store</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fff8fa;
+    color: #333;
+}
+
+header {
+    background: linear-gradient(120deg,#e91e63,#9c27b0);
+    color: white;
+    padding: 25px 15px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 34px;
+    margin-bottom: 8px;
+}
+
+nav {
+    background: #fff;
+    padding: 15px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    box-shadow: 0 2px 8px #ddd;
+}
+
+nav a {
+    color: #9c2160;
+    text-decoration: none;
+    margin: 0 9px;
+    font-weight: bold;
+}
+
+.hero {
+    background: linear-gradient(120deg,#fce4ec,#f3e5f5);
+    text-align: center;
+    padding: 65px 15px;
+}
+
+.hero h2 {
+    font-size: 30px;
+    color: #9c2160;
+    margin-bottom: 12px;
+}
+
+.hero p {
+    margin-bottom: 22px;
+}
+
+.btn {
+    background: #e91e63;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 15px;
+    text-decoration: none;
+    display: inline-block;
+}
+
+section {
+    padding: 35px 15px;
+}
+
+.section-title {
+    text-align: center;
+    color: #9c2160;
+    margin-bottom: 25px;
+    font-size: 26px;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(210px,1fr));
+    gap: 20px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.product {
+    background: white;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px #ddd;
+    text-align: center;
+    padding-bottom: 18px;
+}
+
+.product img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.product h3 {
+    color: #9c2160;
+    margin: 13px 5px;
+}
+
+.product p {
+    margin: 8px;
+}
+
+.price {
+    color: #e91e63;
+    font-weight: bold;
+    font-size: 19px;
+}
+
+.product button {
+    margin: 5px 3px;
+}
+
+.cart {
+    max-width: 700px;
+    margin: auto;
+    background: white;
+    padding: 22px;
+    border-radius: 15px;
+    box-shadow: 0 3px 12px #ddd;
+}
+
+.cart-item {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 12px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.remove {
+    background: #777;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+.total {
+    font-size: 21px;
+    font-weight: bold;
+    color: #e91e63;
+    margin-top: 18px;
+}
+
+form {
+    max-width: 550px;
+    margin: auto;
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 3px 12px #ddd;
+}
+
+form input, form textarea {
+    width: 100%;
+    padding: 14px;
+    margin: 10px 0;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+form button {
+    width: 100%;
+    margin-top: 12px;
+}
+
+.about {
+    background: #fce4ec;
+    text-align: center;
+    line-height: 1.8;
+}
+
+footer {
+    background: #542044;
+    color: white;
+    text-align: center;
+    padding: 25px 10px;
+    line-height: 2;
+}
+
+button {
+    cursor: pointer;
+}
+
+@media(max-width:480px) {
+    header h1 {
+        font-size: 28px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 6px;
+        font-size: 13px;
+    }
+
+    .hero h2 {
+        font-size: 25px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🛍️ ShopBD</h1>
+    <p>আপনার পছন্দের পোশাকের বিশ্বস্ত অনলাইন দোকান</p>
+</header>
+
+<nav>
+    <a href="#home">হোম</a>
+    <a href="#products">পোশাক</a>
+    <a href="#cart">কার্ট</a>
+    <a href="#order">অর্ডার</a>
+    <a href="#about">আমাদের সম্পর্কে</a>
+</nav>
+
+<div class="hero" id="home">
+    <h2>স্বাগতম ShopBD-তে ❤️</h2>
+    <p>আপনার পছন্দের সুন্দর পোশাক কিনুন সহজেই।</p>
+    <a href="#products" class="btn">এখনই কেনাকাটা করুন</a>
+</div>
+
+<section id="products">
+    <h2 class="section-title">🌸 আমাদের পোশাক</h2>
+
+    <div class="products">
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=600" alt="মডার্ন ফ্রক">
+            <h3>মডার্ন ফ্রক</h3>
+            <p>সাইজ: M, L, XL</p>
+            <p class="price">৳১২০০</p>
+            <button class="btn" onclick="addToCart('মডার্ন ফ্রক',1200)">Add to Cart</button>
+            <button class="btn" onclick="buyNow('মডার্ন ফ্রক',1200)">Buy Now</button>
+        </div>
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=600" alt="ছেলেদের টি শার্ট">
+            <h3>ছেলেদের টি-শার্ট</h3>
+            <p>সাইজ: M, L, XL</p>
+            <p class="price">৳৫৫০</p>
+            <button class="btn" onclick="addToCart('ছেলেদের টি-শার্ট',550)">Add to Cart</button>
+            <button class="btn" onclick="buyNow('ছেলেদের টি-শার্ট',550)">Buy Now</button>
+        </div>
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1542272604-787c3835535d?w=600" alt="জিন্স প্যান্ট">
+            <h3>জিন্স প্যান্ট</h3>
+            <p>সাইজ: ৩০, ৩২, ৩৪</p>
+            <p class="price">৳৯৫০</p>
+            <button class="btn" onclick="addToCart('জিন্স প্যান্ট',950)">Add to Cart</button>
+            <button class="btn" onclick="buyNow('জিন্স প্যান্ট',950)">Buy Now</button>
+        </div>
+
+    </div>
+</section>
+
+<section id="cart">
+    <h2 class="section-title">🛒 আপনার শপিং কার্ট</h2>
+
+    <div class="cart">
+        <p>মোট পণ্য: <span id="cartCount">0</span></p>
+
+        <div id="cartItems">
+            আপনার কার্ট খালি।
+        </div>
+
+        <p class="total">
+            মোট দাম: ৳<span id="totalPrice">0</span>
+        </p>
+
+        <button class="btn" onclick="goToOrder()">
+            অর্ডার করুন
+        </button>
+    </div>
+</section>
+
+<section id="order">
+    <h2 class="section-title">📦 অর্ডার সম্পন্ন করুন</h2>
+
+    <form onsubmit="sendWhatsApp(event)">
+
+        <input type="text" id="customerName"
+        placeholder="আপনার নাম লিখুন" required>
+
+        <input type="tel" id="customerPhone"
+        placeholder="আপনার মোবাইল নম্বর" required>
+
+        <textarea id="customerAddress"
+        placeholder="আপনার সম্পূর্ণ ঠিকানা লিখুন"
+        rows="4" required></textarea>
+
+        <button type="submit" class="btn">
+            WhatsApp-এ অর্ডার করুন
+        </button>
+
+    </form>
+</section>
+
+<section class="about" id="about">
+    <h2>💖 আমাদের সম্পর্কে</h2>
+    <p>
+        ShopBD একটি অনলাইন পোশাকের দোকান।
+        আমরা আপনাদের পছন্দের পোশাক সহজে
+        কেনাকাটার সুযোগ দিতে চাই।
+    </p>
+</section>
+
+<footer>
+    <h3>ShopBD 🛍️</h3>
+    <p>আপনার কেনাকাটার বিশ্বস্ত ঠিকানা</p>
+    <p>যোগাযোগ: 01968758807</p>
+    <p>© 2026 ShopBD. All Rights Reserved.</p>
+</footer>
+
+<script>
+let cart = [];
+
+function addToCart(name, price) {
+    cart.push({name:name, price:price});
+    updateCart();
+    alert(name + " কার্টে যোগ হয়েছে!");
+}
+
+function buyNow(name, price) {
+    cart.push({name:name, price:price});
+    updateCart();
+    goToOrder();
+}
+
+function removeItem(index) {
+    cart.splice(index,1);
+    updateCart();
+}
+
+function updateCart() {
+    let total = 0;
+    let html = "";
+
+    cart.forEach(function(item,index) {
+        total += item.price;
+
+        html += `
+        <div class="cart-item">
+            <span>${item.name} - ৳${item.price}</span>
+            <button class="remove"
+            onclick="removeItem(${index})">মুছুন</button>
+        </div>`;
+    });
+
+    document.getElementById("cartCount").innerText = cart.length;
+    document.getElementById("totalPrice").innerText = total;
+
+    document.getElementById("cartItems").innerHTML =
+        cart.length ? html : "আপনার কার্ট খালি।";
+}
+
+function goToOrder() {
+    if(cart.length === 0) {
+        alert("আগে কার্টে পণ্য যোগ করুন।");
+        return;
+    }
+
+    document.getElementById("order").scrollIntoView({
+        behavior:"smooth"
+    });
+}
+
+function sendWhatsApp(event) {
+    event.preventDefault();
+
+    if(cart.length === 0) {
+        alert("আগে কার্টে পণ্য যোগ করুন।");
+        return;
+    }
+
+    let name = document.getElementById("customerName").value;
+    let phone = document.getElementById("customerPhone").value;
+    let address = document.getElementById("customerAddress").value;
+
+    let message = "নতুন অর্ডার - ShopBD\n\n";
+    message += "ক্রেতার নাম: " + name + "\n";
+    message += "মোবাইল: " + phone + "\n";
+    message += "ঠিকানা: " + address + "\n\n";
+    message += "অর্ডারের তালিকা:\n";
+
+    let total = 0;
+
+    cart.forEach(function(item,index) {
+        message += (index+1) + ". " + item.name +
+        " - " + item.price + " টাকা\n";
+
+        total += item.price;
+    });
+
+    message += "\nমোট পণ্য: " + cart.length;
+    message += "\nমোট বিল: " + total + " টাকা";
+
+    const shopNumber = "8801968758807";
+
+    const url = "https://wa.me/" + shopNumber +
+    "?text=" + encodeURIComponent(message);
+
+    window.location.href = url;
+}
+</script>
+
+</body>
+</html>
